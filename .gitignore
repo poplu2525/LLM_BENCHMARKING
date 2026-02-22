@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+outputs/results.json
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.zip
+*.tar
+*.gz
