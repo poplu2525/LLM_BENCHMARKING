@@ -1,1 +1,1 @@
-{"id":"vqa_sample_1","image":"datasets/images/sample.png","question":"What is shown?","ground_truth":"sample"}
+{"id":"vqa_sample_1","image":"datasets/images/your_image.png","question":"What is shown?","ground_truth":"sample"}

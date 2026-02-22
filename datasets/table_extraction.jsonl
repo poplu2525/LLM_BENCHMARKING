@@ -1,1 +1,1 @@
-{"id":"table_sample_1","image":"datasets/images/sample.png","question":"Extract table.","ground_truth":{"col1":"value1"}}
+{"id":"table_sample_1","image":"datasets/images/your_image.png","question":"Extract table.","ground_truth":{"col1":"value1"}}

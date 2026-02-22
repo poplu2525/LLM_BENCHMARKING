@@ -1,1 +1,1 @@
-{"id":"kv_sample_1","image":"datasets/images/sample.png","question":"Extract invoice_number.","ground_truth":{"invoice_number":"123"}}
+{"id":"kv_sample_1","image":"datasets/images/your_image.png","question":"Extract invoice_number.","ground_truth":{"invoice_number":"123"}}
